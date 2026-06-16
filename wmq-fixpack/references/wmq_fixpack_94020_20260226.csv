@@ -1,0 +1,28 @@
+APAR,Is Security,Is HIPER,Description
+DT433340,Y,N,IBM MQ and IBM MQ Appliance CVE-2026-1713 [CVSS base score 5.5]
+DT457904,Y,N,IBM MQ and IBM MQ Appliance CVE-2025-12635 [CVSS base score 5.4]
+DT459614,Y,N,IBM MQ Appliance CVE-2025-39971 and CVE-2025-39955 [CVSS base score 7.6]
+DT460995,Y,N,IBM MQ CVE-2026-21945 and CVE-2026-21932 and CVE-2026-21933 and CVE-2026-21925 [CVSS base score 7.5]
+DT461364,Y,N,IBM MQ CVE-2025-14914 [CVSS base score 7.6]
+DT462831,Y,N,IBM MQ CVE-2025-15467 and CVE-2026-22796 [CVSS base score 9.8]
+DT440509,N,Y,IBM MQ local or remote queue disappears after it has been created and used by the application
+DT448970,N,Y,IBM MQ client applications executed by non-mqm users may experience performance degradation after a system reboot.
+DT462779,N,N,Third party component updates for Fix Pack 9.4.0.20
+DT188863,N,N,REFRESH CLUSTER REPOS(YES) results in channel to full repository remaining in STOPPED state
+DT260509,N,N,MQ Managed XMS .NET client with reconnect fails due to a StackOverflow exception.
+DT428270,N,N,IBM MQ XMS .NET application hangs during reconnect operation.
+DT428275,N,N,Messages returned as "Modified" by AMQP clients are not handled correctly by the IBM MQ AMQP service
+DT428311,N,N,MQ .NET allocates unnecessary memory when performing MQPUT with a non-RFH message
+DT429757,N,N,AMQ5771E error message reported in queue manager error log when installing a fix pack on AIX
+DT429835,N,N,IllegalStateException from Apache QPid causes unexpected end of IBM MQ AMQP service
+DT437109,N,N,IBM MQ client applications may encounter an issue where the same message is browsed twice under certain conditions
+DT439724,N,N,Priority and persistence properties are not set correctly in outbound AMQP message header
+DT443309,N,N,SVRCONN channel closes with insufficient diagnostics to determine the underlying cause
+DT444258,N,N,IBM MQ application may end unexpectedly due to memory exception from conflicting libcurl libraries
+DT447075,N,N,IBM MQ Web Console does not allow modification of the Queue PUT/GET attributes
+DT447623,N,N,Unable to set the KEYRPWD QM attribute via PCF using an IBM MQ Java client
+DT450281,N,N,MQ Console sorting by Maximum Depth is not working as expected
+DT450383,N,N,MQ LDAP Authorization and Authentication checks take a very long time if OAMLdapConnectTimeout is set
+DT450505,N,N,IBM MQ mqcertck tool does not correctly handle key repositories in PKCS#12 format
+DT448704,N,N,In IBM i V7R6M0 IBM MQ job AMQZLAA0 ends abnormally with MCH1210
+DT457490,N,N,Issues with IBM MQ 9.4 graphical installer on Microsoft Windows
